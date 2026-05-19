@@ -36,7 +36,7 @@ mambu-malundwa-censo-audit/
 ├── requirements.txt           <-- Dependências (pandas, openpyxl)
 ├── data/
 │   ├── raw/                   <-- Ficheiros CSV brutos intocados do INE
-│   └── processed/             <-- Master Sheet final, higienizada e faturável
+│   └── processed/             <-- Master Sheet final, higienizada e facturável
 ├── notebooks/
 │   └── take1_analysis.ipynb   <-- Cálculo exploratório de correlações
 └── src/
