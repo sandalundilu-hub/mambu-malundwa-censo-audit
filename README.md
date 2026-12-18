@@ -5,7 +5,7 @@ Este repositório serve como validação metodológica e prova de conceito técn
 
 ---
 
-## 🚨 Os Gargalos Detetados no Ficheiro Bruto (INE)
+ Os Gargalos Detetados no Ficheiro Bruto (INE)
 
 Durante a fase de ingestão, a nossa auditoria identificou falhas graves na consistência dos dados originais que corrompem análises automatizadas em ferramentas de Business Intelligence (Power BI/Looker Studio):
 
@@ -16,19 +16,19 @@ Durante a fase de ingestão, a nossa auditoria identificou falhas graves na cons
 
 ---
 
-## 🛠️ A Solução Aplicada: O Padrão Mambu Malundwa
+A Solução Aplicada: O Padrão Mambu Malundwa
 
 O nosso pipeline executa uma transformação estrita da fuba bruta para garantir a integridade total do dado:
 * **Flat-Mapping de Metadados:** Fusão de row-headers numa única camada string limpa.
 * **Normalização Geográfica:** Passagem de filtros textuais nativos (`.str.strip().str.upper()`) e acoplamento de dicionários categóricos rígidos.
 * **Recálculo Absoluto:** Rejeição de todas as colunas de percentagem originais. Todos os rácios da Mambu Malundwa são calculados dividindo os subgrupos vulneráveis pela população absoluta real extraída da folha mestre **Q1.1**.
 
-### 💡 Recomendação de Engenharia (Mitigação desde a Base)
+Recomendação de Engenharia (Mitigação desde a Base)
 Para evitar estes grumos estatísticos no futuro, a engenharia de dados da Mambu Malundwa defende o fim absoluto da introdução manual de texto em campo. A solução passa por desenhar matrizes planas na exportação e forçar o uso de **listas suspensas (dropdowns) predefinidas com validação estrita** no software de recolha (KoboToolbox/ODK), bloqueando o erro diretamente na entrada dos dados.
 
 ---
 
-## 📊 Arquitetura do Repositório
+Arquitetura do Repositório
 
 ```text
 mambu-malundwa-censo-audit/
